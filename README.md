@@ -1,6 +1,11 @@
 <div align="center">
 
-# Faltora
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-hell.svg">
+    <img src="./assets/logo.svg" alt="Faltora" width="320">
+  </picture>
+</h1>
 
 **Deine Website. Deine Freiheit. Kostenlos für alle.**
 
