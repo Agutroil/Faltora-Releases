@@ -40,56 +40,59 @@ Als Ausgangspunkt wählst du eine Vorlage für deine Branche. Farben und Layout 
 <details>
 <summary><strong>Systemvoraussetzungen &amp; Webhosting</strong> · PHP ab 8.3 · HTTPS · Keine Datenbank nötig</summary>
 
-- **Was muss mein Webhosting können?**  
-   Du brauchst PHP ab 8.3 mit aktivierten PHP-Sitzungen und eine Website, die über HTTPS erreichbar ist. Faltora speichert deine Inhalte in Dateien. Du brauchst keine Datenbank, kein SSH und kein Node.js.
+- **Was brauche ich?**  
+   Du brauchst Speicherplatz für deine Website bei einem Anbieter. Das nennt man Webhosting. Eine Datenbank musst du nicht dazubuchen.
 
-- **Wo kommen die Dateien hin?**  
-   Stell dir vier Ordner nebeneinander vor. Deine Domain öffnet nur `site`. Die drei anderen Ordner `core`, `admin` und `themes` enthalten Programmdateien und bleiben außerhalb des öffentlichen Bereichs.
+- **Welche Ordner brauche ich?**  
+   Du lädst vier Ordner nebeneinander hoch. Nur der Ordner `site` ist für Besucher bestimmt. In `core`, `admin` und `themes` liegen die Programmdateien.
 
-- **Wie prüfe ich meinen Zugang?**  
-   Öffne deinen Webspace per SFTP. Wenn du neben dem Website-Ordner weitere Ordner anlegen kannst, hast du den nötigen Dateizugriff. Das ist je nach Anbieter unterschiedlich.
+- **Geht das bei jedem Anbieter?**  
+   Das hängt von deinem Vertrag ab. Wenn du nur den Inhalt von `site` siehst und daneben keine Ordner anlegen kannst, frag deinen Anbieter.
 
-- **So fragst du beim Anbieter nach**  
-   „Kann ich vier Ordner per SFTP hochladen und meine Domain so einrichten lassen, dass nur der Ordner `site` öffentlich ist?“
+- **Diese Frage kannst du kopieren**  
+   „Ich möchte Faltora installieren. Kann ich vier Ordner per SFTP hochladen, sodass nur der Ordner site über meine Internetadresse erreichbar ist? Unterstützt mein Paket PHP ab 8.3 mit PHP-Sitzungen und HTTPS? Können Sie das für mich einrichten?“
 
 </details>
 
 <details>
 <summary><strong>Installationsanleitung</strong> · Vom Datei-Upload bis zur ersten Anmeldung in fünf Schritten</summary>
 
-> Vorschau – Faltora ist noch in Entwicklung. Sobald der Download verfügbar ist, findest du die passende Anleitung im Paket.
+> Vorschau – Faltora kannst du noch nicht herunterladen. Diese fünf Schritte zeigen dir, wie die Einrichtung gedacht ist.
 
-1. **Vier Ordner hochladen**  
-   Wähle einen leeren, nicht öffentlichen Bereich deines Webspace. Lade `site`, `core`, `admin` und `themes` per SFTP zusammen dorthin hoch. Behalte die Ordnerstruktur bei. In `site` gehören auch `storage` und die versteckte Datei `.htaccess`.
+1. **Mit dem Webspace verbinden**  
+   Unter Windows empfehle ich [WinSCP](https://winscp.net/eng/download.php). Öffne das Programm und wähle SFTP für die verschlüsselte Übertragung. Gib Serveradresse, Port, Benutzername und Passwort ein. Diese Angaben bekommst du von deinem Anbieter. Klicke auf „Anmelden“.
 
-2. **Domain verbinden**  
-   Wähle beim Anbieter `site` als Startordner deiner Domain. Aktiviere HTTPS. PHP muss während der Einrichtung in `site` und dauerhaft in `site/storage` schreiben dürfen.
+2. **Vier Ordner hochladen**  
+   Wähle bei deinem Anbieter einen leeren, privaten Ordner. Kopiere `site`, `core`, `admin` und `themes` gemeinsam hinein. Behalte alle Dateien bei. In `site` liegen auch der Ordner `storage` und die versteckte Datei `.htaccess`.
 
-3. **Zugriff bestätigen**  
-   Öffne deine Website über HTTPS und lass den Tab offen. Lade die Bestätigungsdatei herunter und lade sie unverändert in `site` neben `index.php` hoch. Bestätige den Schritt im offenen Tab.
+3. **Internetadresse einrichten**  
+   Bitte deinen Anbieter, deine Internetadresse mit `site` zu verbinden und HTTPS einzuschalten. Damit Faltora Daten speichern kann, braucht PHP Schreibrechte in `site` während der Einrichtung und in `site/storage` auch danach.
 
-4. **Website gestalten**  
-   Wähle ein eigenes Passwort mit mindestens 15 Zeichen, das du nur hier verwendest. Wähle deine Branche und dein Design. Prüfe deine Kontaktdaten, denn Faltora speichert deine Angaben sofort.
+4. **Zugriff bestätigen**  
+   Öffne deine Website und lass das Fenster offen. Lade die Bestätigungsdatei herunter. Kopiere sie unverändert in `site` neben `index.php`. Gehe zurück zur Website und bestätige den Schritt.
 
-5. **Einrichtung abschließen**  
-   Lass PHP nur noch in `site/storage` schreiben. Prüfe, dass die Dateien dort über den Browser gesperrt sind. Falls du Hilfe brauchst, frag deinen Anbieter. Zum Bearbeiten hängst du später `/index.php?admin` an deine Domain an.
+5. **Website einrichten**  
+   Wähle ein neues Passwort mit mindestens 15 Zeichen, deine Branche und dein Design. Prüfe deine Kontaktdaten. Faltora speichert sie sofort.
+
+**Nach der Einrichtung**  
+Bitte deinen Anbieter zu prüfen, dass PHP nur noch in `site/storage` speichern darf und niemand die Dateien dort über den Browser öffnen kann. Zum Bearbeiten hängst du `/index.php?admin` an deine Internetadresse an.
 
 </details>
 
 <details>
 <summary><strong>Brauche ich eine Datenbank?</strong> · Wann sie sinnvoll wäre und wie du sie verbinden würdest</summary>
 
-- **Für den Start reicht dein Webhosting**  
-   Faltora speichert Texte, Preise und Einstellungen in Dateien. Du brauchst keine Datenbank zu buchen. Eine vorhandene MySQL- oder MariaDB-Datenbank lässt sich derzeit nicht mit Faltora verbinden.
+- **Muss ich etwas einrichten?**  
+   Nein. Faltora speichert Texte, Preise und Einstellungen in Dateien. Wenn dein Anbieter eine Datenbank mitliefert, kannst du sie leer lassen.
 
-- **Wann wäre eine Datenbank hilfreich?**  
-   Bei vielen Buchungen könntest du zum Beispiel schnell alle freien Termine eines Tages suchen. Wenn zwei Personen gleichzeitig denselben Termin buchen, könnte eine passende Buchungsfunktion mit einer Datenbank eine Doppelbuchung verhindern.
+- **Wann hilft eine Datenbank?**  
+   Stell dir einen Friseursalon mit vielen Terminen vor. Ein Buchungssystem könnte mit einer Datenbank schnell freie Zeiten finden und verhindern, dass zwei Kunden denselben Termin buchen.
 
-- **Wie würde die Verbindung funktionieren?**  
-   Falls Faltora später Datenbanken unterstützt, würdest du beim Hoster eine Datenbank mit eigenem Benutzer anlegen. Der Hoster nennt dir die Serveradresse und den Datenbanknamen. Diese Angaben würdest du zusammen mit Benutzername und Passwort in Faltora eintragen und die Verbindung testen.
+- **Kann ich eine Datenbank verbinden?**  
+   Das geht in Faltora zurzeit nicht. Du musst dafür also keine Einstellung suchen.
 
-- **Was passiert mit bestehenden Inhalten?**  
-   Eine Verbindung allein überträgt keine Inhalte. Für einen Umstieg müssten die Dateien zuerst gesichert und die Daten anschließend importiert und geprüft werden.
+- **Wie würde das später gehen?**  
+   Falls diese Funktion kommt, würdest du beim Anbieter eine Datenbank mit eigenem Benutzer anlegen. Dann würdest du in Faltora die Serveradresse, den Datenbanknamen, den Benutzernamen und das Passwort eingeben und die Verbindung testen. Bestehende Inhalte müsstest du extra sichern und übertragen.
 
 </details>
 
