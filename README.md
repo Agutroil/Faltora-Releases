@@ -74,8 +74,31 @@ Als Ausgangspunkt wählst du eine Vorlage für deine Branche. Farben und Layout 
 5. **Website einrichten**  
    Wähle ein neues Passwort mit mindestens 15 Zeichen, deine Branche und dein Design. Prüfe deine Kontaktdaten. Faltora speichert sie sofort.
 
-**Nach der Einrichtung**  
-Bitte deinen Anbieter zu prüfen, dass PHP nur noch in `site/storage` speichern darf und niemand die Dateien dort über den Browser öffnen kann. Zum Bearbeiten hängst du `/index.php?admin` an deine Internetadresse an.
+### Nach der Einrichtung – so prüfst du den Datenordner selbst
+
+Faltora speichert in `site/storage` unter anderem deine Inhalte und Sicherungen. Faltora muss dort schreiben dürfen. Besucher dürfen die Dateien nicht direkt öffnen können.
+
+1. **Schutzdatei prüfen**  
+   Verbinde dich in WinSCP per SFTP. Öffne auf dem Server `site` und dann `storage`. Blende versteckte Dateien ein. Fehlt dort `.htaccess`, lade die Datei aus dem gleichnamigen Ordner im Faltora-Paket hoch. Überschreibe keine eigene Schutzdatei.
+
+2. **Schreibrechte ansehen**  
+   Klicke in WinSCP mit der rechten Maustaste auf `storage` und wähle „Eigenschaften“. Notiere die bisherigen Rechte. Das Häkchen „W“ steht für Schreiben. Lass die Option für Unterordner und Dateien („rekursiv“) ausgeschaltet.
+
+3. **Nur bei Bedarf ändern**  
+   Wenn PHP laut Anbieter als Eigentümer des Ordners läuft, aktiviere für `storage` das „W“ beim Eigentümer. Lass „W“ für „Andere“ aus und entziehe einer Gruppe nur dann Schreibrechte, wenn sie diese nicht benötigt. Entferne bei `site` das für die Einrichtung zusätzlich gesetzte Schreibrecht. Lass die anderen Rechte unverändert. Das kann auch deine eigenen Uploads in `site` einschränken. Wenn du nicht weißt, welches Konto PHP nutzt, ändere nichts und frag den Support.
+
+4. **Speichern testen**  
+   Öffne deine Internetadresse mit `/index.php?admin` am Ende. Erstelle unter „Sicherungen“ eine Sicherung. Prüfe, ob sie in der Liste erscheint.
+
+5. **Zugriff von außen testen**  
+   Erstelle auf deinem PC eine Textdatei mit dem Inhalt „Test“ und einem eigenen Namen, etwa `probe-4827.txt`. Lade sie nach `site/storage` hoch. Öffne in einem privaten Browserfenster deine Internetadresse mit `/storage/probe-4827.txt` am Ende. Verwende deinen Dateinamen. Lösche die Testdatei danach in WinSCP.
+
+6. **Was bedeutet das Ergebnis?**  
+   „Zugriff verweigert“ (403) oder „Nicht gefunden“ (404) ist bei der hochgeladenen Datei ein gutes Zeichen. Der Ordner allein reicht als Test nicht aus. Erscheint „Test“, startet ein Download oder ist das Ergebnis unklar, lass die Website bis zur Klärung privat. Die Schreibrechte allein sperren den Browserzugriff nicht.
+
+**Zum Kopieren für den Support**
+
+> „Bitte sperren Sie den direkten Zugriff über das Internet auf `site/storage` und alle Dateien darin. Welches Konto verwendet PHP und wie erlaube ich ihm nach der Einrichtung das Schreiben nur im Datenordner?“
 
 </details>
 
