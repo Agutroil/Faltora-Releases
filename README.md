@@ -35,6 +35,47 @@ Als Ausgangspunkt wählst du eine Vorlage für deine Branche. Farben und Layout 
 | Vorschau | Änderungen vor dem Veröffentlichen direkt auf der Seite ansehen |
 | Betrieb | Eine einfache Website mit PHP und dateibasierter Speicherung betreiben |
 
+## Faltora auf deinem Webspace
+
+<details>
+<summary><strong>Systemvoraussetzungen &amp; Webhosting</strong> · PHP ab 8.3 · HTTPS · Keine Datenbank nötig</summary>
+
+- **PHP und HTTPS**  
+   Wähle ein Hosting-Paket mit PHP 8.3 oder neuer, aktivierten PHP-Sitzungen und einer über HTTPS erreichbaren Domain.
+
+- **Dateizugriff**  
+   Du brauchst SFTP-Zugriff auf das öffentliche Website-Verzeichnis und die Ebene darüber. Frage deinen Anbieter, ob du das Zielverzeichnis der Domain selbst festlegen kannst.
+
+- **Speicher und Rechte**  
+   PHP muss in `storage/` schreiben können. Direkte Webzugriffe auf diesen Ordner müssen gesperrt sein. Während der Einrichtung braucht PHP zusätzlich Schreibzugriff auf das Website-Verzeichnis.
+
+- **Was du dir sparen kannst**  
+   Faltora speichert Inhalte in Dateien. Für den Betrieb brauchst du weder eine Datenbank noch SSH oder Node.js.
+
+</details>
+
+<details>
+<summary><strong>Installationsanleitung</strong> · Vom Datei-Upload bis zur ersten Anmeldung in fünf Schritten</summary>
+
+> Vorschau für den aktuellen Entwicklungsstand. Es gibt noch keinen Installationsdownload. Für die erste öffentliche Version gilt die Anleitung im jeweiligen Paket.
+
+1. **Webspace vorbereiten**  
+   Lege ein leeres Verzeichnis `site/` an und richte die Domain über HTTPS darauf ein. Verwende für die Erstinstallation keinen Ordner mit einer bestehenden Website.
+
+2. **Dateien hochladen**  
+   Übertrage den Inhalt von `site/` per SFTP inklusive `storage/` und der versteckten Datei `.htaccess`. Lege `core/`, `admin/` und `themes/` neben `site/` ab. Nur `site/` darf öffentlich erreichbar sein.
+
+3. **Zugriff bestätigen**  
+   Öffne die Website über HTTPS. Lass den Tab geöffnet, lade die einmalige Bestätigungsdatei herunter und übertrage sie unverändert neben `index.php`. Schließe die Bestätigung im selben Tab ab.
+
+4. **Website einrichten**  
+   Vergib ein einzigartiges Passwort mit mindestens 15 Zeichen. Wähle Branche und Design und prüfe deine Kontaktdaten. Die Einrichtung speichert deine Angaben sofort.
+
+5. **Installation prüfen**  
+   Entziehe PHP die vorübergehenden Schreibrechte im Website-Verzeichnis. Nur `storage/` bleibt beschreibbar. Prüfe, dass der Browser nicht direkt auf diesen Ordner zugreifen kann. Öffne `index.php?admin` für die weitere Bearbeitung.
+
+</details>
+
 ## So sollen Updates funktionieren
 
 ![Geplanter Ablauf mit Versionshinweisen, Sicherung und Wiederherstellung](./assets/faltora-updates.webp)
