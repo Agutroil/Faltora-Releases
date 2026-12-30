@@ -14,16 +14,18 @@ auf dem eigenen PHP-Webhosting.
 
 </div>
 
-> [!NOTE]
-> **Faltora ist in Entwicklung.** Die erste öffentliche Version ist noch nicht verfügbar. Dieses Repository ist für künftige Veröffentlichungen und ihre Versionshinweise vorgesehen.
+> [!IMPORTANT]
+> **Faltora befindet sich in Entwicklung.** Es gibt noch keine öffentliche Version, keinen Installationsdownload und keine freigegebenen Updates. Einen Starttermin gibt es noch nicht.
 
-## Eine Website, die zu deinem Alltag passt
+![Ein Blumenladen und seine Website auf Desktop und Smartphone – Konzeptillustration](./assets/faltora-website.webp)
 
-Am Samstag schließt dein Salon früher. Du möchtest die Öffnungszeiten am Handy ändern und kurz prüfen, wie deine Gäste den Hinweis sehen. Genau solche Aufgaben sollen mit Faltora in wenigen Schritten möglich sein.
+## Vom Schaufenster auf den Bildschirm
 
-Du wählst eine Vorlage für deine Branche, gestaltest sie nach deinen Vorstellungen und pflegst die Inhalte selbst. Wenn du später ein anderes Design ausprobierst, bleiben deine Texte, Preise und Kontaktdaten erhalten.
+Dein Blumenladen öffnet am Muttertag schon um acht Uhr. Mit Faltora sollst du die Sonderöffnungszeiten direkt am Handy eintragen, die Vorschau prüfen und den Hinweis rechtzeitig online stellen können.
 
-## Was der Prototyp schon kann
+Als Ausgangspunkt wählst du eine Vorlage für deine Branche. Farben und Layout kannst du unabhängig davon ändern. Deine Texte, Preise und Kontaktdaten sollen dabei erhalten bleiben.
+
+## Das steckt im Prototyp
 
 | Bereich | Aktueller Stand |
 | --- | --- |
@@ -33,13 +35,21 @@ Du wählst eine Vorlage für deine Branche, gestaltest sie nach deinen Vorstellu
 | Vorschau | Änderungen vor dem Veröffentlichen direkt auf der Seite ansehen |
 | Betrieb | Eine einfache Website mit PHP und dateibasierter Speicherung betreiben |
 
-## Woran ich als Nächstes arbeite
+## So sollen Updates funktionieren
 
-- [ ] **Einrichtung** – Vor dem ersten Start prüfen, ob das Webhosting die Voraussetzungen erfüllt, und bei Problemen verständliche Lösungen anzeigen.
-- [ ] **Datensicherung** – Frühere Stände sichern und nach einer Fehlbedienung wiederherstellen.
-- [ ] **Faltora Studio** – Seitenabschnitte direkt in der Vorschau auswählen und auf dem Smartphone bearbeiten.
-- [ ] **Medien** – Eigene Logos und Fotos hochladen, Bildausschnitte festlegen und Bilder austauschen.
-- [ ] **Updates** – Neue Versionen einspielen und dabei eigene Inhalte und Einstellungen bewahren.
+![Geplanter Ablauf mit Versionshinweisen, Sicherung und Wiederherstellung](./assets/faltora-updates.webp)
+
+1. **Änderungen ansehen.** In Faltora sollst du erfahren, was eine neue Version verbessert und ob sie zu deinem Webhosting passt.
+2. **Website sichern.** Vor der Installation soll Faltora den bisherigen Stand mit deinen Inhalten und Einstellungen sichern.
+3. **Aktualisieren und prüfen.** Du entscheidest, wann du das Update startest. Falls etwas schiefgeht, soll sich der gesicherte Stand wiederherstellen lassen.
+
+Nach der ersten Freigabe findest du hier die Installationspakete und zu jeder Version eine Übersicht der Änderungen.
+
+## Was als Nächstes geplant ist
+
+- **Einrichtungsassistent** prüft dein PHP-Webhosting und erklärt, wie du fehlende Voraussetzungen erfüllst.
+- **Faltora Studio** lässt dich Seitenabschnitte direkt in der Vorschau auswählen und am Smartphone bearbeiten.
+- **Medienverwaltung** hilft dir, eigene Logos und Fotos hochzuladen, zuzuschneiden und auszutauschen.
 
 ## Was kostet Faltora?
 
