@@ -19,26 +19,22 @@ auf dem eigenen PHP-Webhosting.
 
 ![Ein Blumenladen und seine Website auf Desktop und Smartphone – Konzeptillustration](./assets/faltora-website.webp)
 
-## Vom Schaufenster auf den Bildschirm
+**Deine Website. Deine Freiheit.** Mit Faltora kannst du als Selbstständiger, im Verein oder im Unternehmen deine Website auf eigenem PHP-Webhosting pflegen. Das CMS soll kostenlos bleiben. Domain und Hosting wählst und bezahlst du selbst.
 
-Dein Blumenladen öffnet am Muttertag schon um acht Uhr. Mit Faltora sollst du die Sonderöffnungszeiten direkt am Handy eintragen, die Vorschau prüfen und den Hinweis rechtzeitig online stellen können.
+| Branchenvorlagen | Farbstile | Layouts |
+| :---: | :---: | :---: |
+| **20** | **20** | **3** |
 
-Als Ausgangspunkt wählst du eine Vorlage für deine Branche. Farben und Layout kannst du unabhängig davon ändern. Deine Texte, Preise und Kontaktdaten sollen dabei erhalten bleiben.
+### Ein Rundgang durch Salon Morgenrot
 
-## Das steckt im Prototyp
+An Neujahr ist der Salon geschlossen. Auf der Startseite erfahren Gäste, wann er wieder öffnet. Eine Terminanfrage für Freitag landet im Postfach. Das Team bestätigt den Termin, hinterlegt eine interne Notiz und markiert die Anfrage als erledigt.
 
-| Bereich | Aktueller Stand |
-| --- | --- |
-| Branchenwahl | 20 Branchenvorlagen mit passenden Beispieltexten und Symbolen |
-| Gestaltung | 20 Farbstile und drei Layouts, unabhängig von der Branche wählbar |
-| Bearbeitung | Firmenname, Leistungen, Preise, Öffnungszeiten und Kontaktangaben ändern |
-| Vorschau | Änderungen vor dem Veröffentlichen direkt auf der Seite ansehen |
-| Betrieb | Eine einfache Website mit PHP und dateibasierter Speicherung betreiben |
+Im Studio kannst du Abschnitte verschieben, Bilder mit deutschen und englischen Alternativtexten versehen und verschiedene Designs vergleichen. Eine frühere Fassung lässt sich als Entwurf zurückholen, während die veröffentlichte Website unverändert bleibt.
 
 <details>
 <summary><strong>Faltora Studio 1.27.0 · 9 Screenshots</strong></summary>
 
-Vom ersten Entwurf bis zur Terminanfrage – so sieht die Arbeit an der Website von **Salon Morgenrot** aus. Wähle einen Bildtitel zum Öffnen und Schließen.
+Wähle einen Bildtitel zum Öffnen und Schließen.
 
 <details>
 <summary>1 · Dashboard</summary>
@@ -128,7 +124,7 @@ Nach der ersten Freigabe findest du hier die Installationspakete und zu jeder Ve
 ## Was als Nächstes geplant ist
 
 - **Einrichtungsassistent** prüft dein PHP-Webhosting und erklärt, wie du fehlende Voraussetzungen erfüllst.
-- **Faltora Studio** lässt dich Seitenabschnitte direkt in der Vorschau auswählen und am Smartphone bearbeiten.
+- **Faltora Studio** soll sich auch am Smartphone bequem bedienen lassen.
 - **Medienverwaltung** hilft dir, eigene Logos und Fotos hochzuladen, zuzuschneiden und auszutauschen.
 
 ## Was kostet Faltora?
