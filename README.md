@@ -21,9 +21,7 @@ auf dem eigenen PHP-Webhosting.
 
 Mit Faltora kannst du als Selbstständiger, im Verein oder im Unternehmen deine Website auf eigenem PHP-Webhosting pflegen. Das CMS soll kostenlos bleiben. Domain und Hosting wählst und bezahlst du selbst.
 
-| Branchenvorlagen | Farbstile | Layouts |
-| :---: | :---: | :---: |
-| **20** | **20** | **3** |
+**20** Branchenvorlagen · **20** Farbstile · **3** Layouts
 
 ### Ein Rundgang durch Salon Morgenrot
 
