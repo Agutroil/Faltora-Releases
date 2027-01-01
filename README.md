@@ -35,6 +35,37 @@ Als Ausgangspunkt wählst du eine Vorlage für deine Branche. Farben und Layout 
 | Vorschau | Änderungen vor dem Veröffentlichen direkt auf der Seite ansehen |
 | Betrieb | Eine einfache Website mit PHP und dateibasierter Speicherung betreiben |
 
+<details>
+<summary><strong>Faltora Studio · 6 Screenshots aus dem Prototyp</strong></summary>
+
+Am Beispiel von **Salon Morgenrot** siehst du, wie du die Startseite bearbeitest, Bilder einfügst und verschiedene Designs vergleichst. Klicke auf ein Bild für die volle Auflösung.
+
+**Dashboard**
+
+[![Übersicht mit Sicherungsstatus, Entwürfen und Schnellzugriff](./assets/faltora-studio/01-dashboard.webp)](./assets/faltora-studio/01-dashboard.webp)
+
+**Seiteneditor**
+
+[![Ausgewählter Kopfbereich mit Werkzeugen zum Verschieben und Duplizieren](./assets/faltora-studio/02-editor.webp)](./assets/faltora-studio/02-editor.webp)
+
+**Live-Vorschau**
+
+[![Textfelder neben der Vorschau der Salon-Startseite](./assets/faltora-studio/03-live-vorschau.webp)](./assets/faltora-studio/03-live-vorschau.webp)
+
+**Medienverwaltung**
+
+[![Bild-Upload mit Fokuspunkt und Alternativtexten in zwei Sprachen](./assets/faltora-studio/04-medienverwaltung.webp)](./assets/faltora-studio/04-medienverwaltung.webp)
+
+**Designauswahl**
+
+[![Die Salonvorlagen Strähne, Urban Cut und Naturlicht im Vergleich](./assets/faltora-studio/05-designauswahl.webp)](./assets/faltora-studio/05-designauswahl.webp)
+
+**Module**
+
+[![Einstellungen und JSON-Export für Leistungen und Preise](./assets/faltora-studio/06-module.webp)](./assets/faltora-studio/06-module.webp)
+
+</details>
+
 ## Faltora auf deinem Webspace
 
 **Automatische Einrichtung auf deinem Webspace · Geplant**
