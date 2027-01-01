@@ -38,31 +38,49 @@ Als Ausgangspunkt wählst du eine Vorlage für deine Branche. Farben und Layout 
 <details>
 <summary><strong>Faltora Studio · 6 Screenshots aus dem Prototyp</strong></summary>
 
-Am Beispiel von **Salon Morgenrot** siehst du, wie du die Startseite bearbeitest, Bilder einfügst und verschiedene Designs vergleichst. Klicke auf ein Bild für die volle Auflösung.
+Am Beispiel von **Salon Morgenrot** siehst du, wie du die Startseite bearbeitest, Bilder einfügst und verschiedene Designs vergleichst. Klicke auf den Namen, um das Bild zu öffnen oder wieder zu schließen.
 
-**Dashboard**
+<details>
+<summary><strong>Dashboard</strong></summary>
 
-[![Übersicht mit Sicherungsstatus, Entwürfen und Schnellzugriff](./assets/faltora-studio/01-dashboard.webp)](./assets/faltora-studio/01-dashboard.webp)
+![Übersicht mit Sicherungsstatus, Entwürfen und Schnellzugriff](./assets/faltora-studio/01-dashboard.webp)
 
-**Seiteneditor**
+</details>
 
-[![Ausgewählter Kopfbereich mit Werkzeugen zum Verschieben und Duplizieren](./assets/faltora-studio/02-editor.webp)](./assets/faltora-studio/02-editor.webp)
+<details>
+<summary><strong>Seiteneditor</strong></summary>
 
-**Live-Vorschau**
+![Ausgewählter Kopfbereich mit Werkzeugen zum Verschieben und Duplizieren](./assets/faltora-studio/02-editor.webp)
 
-[![Textfelder neben der Vorschau der Salon-Startseite](./assets/faltora-studio/03-live-vorschau.webp)](./assets/faltora-studio/03-live-vorschau.webp)
+</details>
 
-**Medienverwaltung**
+<details>
+<summary><strong>Live-Vorschau</strong></summary>
 
-[![Bild-Upload mit Fokuspunkt und Alternativtexten in zwei Sprachen](./assets/faltora-studio/04-medienverwaltung.webp)](./assets/faltora-studio/04-medienverwaltung.webp)
+![Textfelder neben der Vorschau der Salon-Startseite](./assets/faltora-studio/03-live-vorschau.webp)
 
-**Designauswahl**
+</details>
 
-[![Die Salonvorlagen Strähne, Urban Cut und Naturlicht im Vergleich](./assets/faltora-studio/05-designauswahl.webp)](./assets/faltora-studio/05-designauswahl.webp)
+<details>
+<summary><strong>Medienverwaltung</strong></summary>
 
-**Module**
+![Bild-Upload mit Fokuspunkt und Alternativtexten in zwei Sprachen](./assets/faltora-studio/04-medienverwaltung.webp)
 
-[![Einstellungen und JSON-Export für Leistungen und Preise](./assets/faltora-studio/06-module.webp)](./assets/faltora-studio/06-module.webp)
+</details>
+
+<details>
+<summary><strong>Designauswahl</strong></summary>
+
+![Die Salonvorlagen Strähne, Urban Cut und Naturlicht im Vergleich](./assets/faltora-studio/05-designauswahl.webp)
+
+</details>
+
+<details>
+<summary><strong>Module</strong></summary>
+
+![Einstellungen und JSON-Export für Leistungen und Preise](./assets/faltora-studio/06-module.webp)
+
+</details>
 
 </details>
 
