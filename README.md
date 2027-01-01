@@ -36,49 +36,70 @@ Als Ausgangspunkt wählst du eine Vorlage für deine Branche. Farben und Layout 
 | Betrieb | Eine einfache Website mit PHP und dateibasierter Speicherung betreiben |
 
 <details>
-<summary><strong>Faltora Studio · 6 Screenshots aus dem Prototyp</strong></summary>
+<summary><strong>Faltora Studio 1.27.0 · 9 Screenshots</strong></summary>
 
-Am Beispiel von **Salon Morgenrot** siehst du, wie du die Startseite bearbeitest, Bilder einfügst und verschiedene Designs vergleichst. Klicke auf den Namen, um das Bild zu öffnen oder wieder zu schließen.
+Vom ersten Entwurf bis zur Terminanfrage – so sieht die Arbeit an der Website von **Salon Morgenrot** aus. Wähle einen Bildtitel zum Öffnen und Schließen.
 
 <details>
-<summary><strong>Dashboard</strong></summary>
+<summary>1 · Dashboard</summary>
 
-![Übersicht mit Sicherungsstatus, Entwürfen und Schnellzugriff](./assets/faltora-studio/01-dashboard.webp)
+![Übersicht mit Schnellzugriff, Entwürfen und Sicherungsstatus](./assets/faltora-studio/1.27.0/01-dashboard.webp)
 
 </details>
 
 <details>
-<summary><strong>Seiteneditor</strong></summary>
+<summary>2 · Seiteneditor</summary>
 
-![Ausgewählter Kopfbereich mit Werkzeugen zum Verschieben und Duplizieren](./assets/faltora-studio/02-editor.webp)
-
-</details>
-
-<details>
-<summary><strong>Live-Vorschau</strong></summary>
-
-![Textfelder neben der Vorschau der Salon-Startseite](./assets/faltora-studio/03-live-vorschau.webp)
+![Werkzeuge zum Verschieben und Duplizieren des Kopfbereichs](./assets/faltora-studio/1.27.0/02-editor.webp)
 
 </details>
 
 <details>
-<summary><strong>Medienverwaltung</strong></summary>
+<summary>3 · Live-Vorschau</summary>
 
-![Bild-Upload mit Fokuspunkt und Alternativtexten in zwei Sprachen](./assets/faltora-studio/04-medienverwaltung.webp)
-
-</details>
-
-<details>
-<summary><strong>Designauswahl</strong></summary>
-
-![Die Salonvorlagen Strähne, Urban Cut und Naturlicht im Vergleich](./assets/faltora-studio/05-designauswahl.webp)
+![Textfelder neben der Vorschau der Salon-Website](./assets/faltora-studio/1.27.0/03-live-vorschau.webp)
 
 </details>
 
 <details>
-<summary><strong>Module</strong></summary>
+<summary>4 · Medienverwaltung</summary>
 
-![Einstellungen und JSON-Export für Leistungen und Preise](./assets/faltora-studio/06-module.webp)
+![Bild-Upload mit Fokuspunkt und zweisprachigen Alternativtexten](./assets/faltora-studio/1.27.0/04-medienverwaltung.webp)
+
+</details>
+
+<details>
+<summary>5 · Designauswahl</summary>
+
+![Die Salonvorlagen Strähne, Urban Cut und Naturlicht im Vergleich](./assets/faltora-studio/1.27.0/05-designauswahl.webp)
+
+</details>
+
+<details>
+<summary>6 · Module</summary>
+
+![Konfiguration und Export von Leistungen und Preisen](./assets/faltora-studio/1.27.0/06-module.webp)
+
+</details>
+
+<details>
+<summary>7 · Startseite</summary>
+
+![Kontakt, Öffnungszeiten und Feiertage auf der Website von Salon Morgenrot](./assets/faltora-studio/1.27.0/07-startseite.webp)
+
+</details>
+
+<details>
+<summary>8 · Anfrage-Postfach</summary>
+
+![Terminanfrage mit Bearbeitungsstatus und interner Notiz](./assets/faltora-studio/1.27.0/08-anfrage-postfach.webp)
+
+</details>
+
+<details>
+<summary>9 · Versionsverlauf</summary>
+
+![Eine frühere Version als Entwurf wiederherstellen](./assets/faltora-studio/1.27.0/09-verlauf.webp)
 
 </details>
 
