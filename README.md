@@ -131,4 +131,8 @@ Faltora soll für alle kostenlos sein. Das gilt auch für die Branchenvorlagen, 
 
 ---
 
-Entwicklung und Pflege von **[Anton Deister · Agutroil](https://github.com/Agutroil)** · [Portfolio](https://agutroil.github.io/)
+## Wer entwickelt Faltora?
+
+Ich bin [Anton Deister (Agutroil)](https://github.com/Agutroil) und entwickle seit 2007 Websites. Faltora ist mein aktuelles Hauptprojekt. Mein Ziel ist, dass du zum Beispiel die Öffnungszeiten für einen Feiertag selbst ändern und vor dem Veröffentlichen direkt auf deiner Seite prüfen kannst.
+
+[Portfolio](https://agutroil.github.io/) · [Häufige Fragen](https://agutroil.github.io/#faq) · [FAQ in English](https://agutroil.github.io/en/#faq)
