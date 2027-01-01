@@ -1,11 +1,6 @@
 <div align="center">
 
-<h1>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-hell.svg">
-    <img src="./assets/logo.svg" alt="Faltora" width="320">
-  </picture>
-</h1>
+<h1><img src="./assets/faltora-studio-banner.webp" alt="Faltora – der Website-Editor und die mobile Ansicht von Salon Morgenrot" width="100%"></h1>
 
 **Deine Website. Deine Freiheit. Kostenlos für alle.**
 
@@ -17,9 +12,14 @@ auf dem eigenen PHP-Webhosting.
 > [!IMPORTANT]
 > **Faltora befindet sich in Entwicklung.** Es gibt noch keine öffentliche Version, keinen Installationsdownload und keine freigegebenen Updates. Einen Starttermin gibt es noch nicht.
 
+<details>
+<summary>Weitere Konzeptillustration für Desktop und Smartphone</summary>
+
 ![Ein Blumenladen und seine Website auf Desktop und Smartphone – Konzeptillustration](./assets/faltora-website.webp)
 
-**Deine Website. Deine Freiheit.** Mit Faltora kannst du als Selbstständiger, im Verein oder im Unternehmen deine Website auf eigenem PHP-Webhosting pflegen. Das CMS soll kostenlos bleiben. Domain und Hosting wählst und bezahlst du selbst.
+</details>
+
+Mit Faltora kannst du als Selbstständiger, im Verein oder im Unternehmen deine Website auf eigenem PHP-Webhosting pflegen. Das CMS soll kostenlos bleiben. Domain und Hosting wählst und bezahlst du selbst.
 
 | Branchenvorlagen | Farbstile | Layouts |
 | :---: | :---: | :---: |
